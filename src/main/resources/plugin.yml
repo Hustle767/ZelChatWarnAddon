@@ -1,0 +1,5 @@
+name: ZelChatWarnAddon
+version: 1.0
+main: com.simplesetupmc.zelchatwarn.ZelChatWarnAddon
+api-version: 1.21
+depend: [ZelChat]
